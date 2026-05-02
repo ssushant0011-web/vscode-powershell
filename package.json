@@ -63,7 +63,7 @@
     "@vscode/extension-telemetry": "^1.2.0",
     "semver": "^7.7.3",
     "untildify": "^4.0.0",
-    "uuid": "^13.0.0",
+    "uuid": "^14.0.0",
     "vscode-languageclient": "^9.0.1",
     "vscode-languageserver-protocol": "^3.17.5"
   },
